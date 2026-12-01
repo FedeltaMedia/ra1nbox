@@ -1,0 +1,18 @@
+#!/bin/sh
+# Ra1nbox boot script: install as /usr/local/bin/oled-start and start it from /etc/rc.local.
+# Copyright (c) 2020-2026 Fedelta Media - SPDX-License-Identifier: MIT
+
+RA1NBOX_DIR=/home/ra1nbox/ra1nbox
+cd "$RA1NBOX_DIR" || exit 1
+
+# NanoHatOLED starts ra1nbox.py from its own directory, so it has to live next to it.
+if [ ! -x ./NanoHatOLED ]; then
+    case "$(uname -m)" in
+        aarch64) cp bin/arm64/NanoHatOLED ./NanoHatOLED ;;  # NanoPi NEO2
+        *)       cp bin/armhf/NanoHatOLED ./NanoHatOLED ;;  # NanoPi NEO
+    esac
+    chmod 755 ./NanoHatOLED
+fi
+
+# Start Ra1nbox software
+./NanoHatOLED

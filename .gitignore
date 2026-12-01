@@ -1,0 +1,9 @@
+# Downloaded / installed separately (see README)
+/checkra1n
+/irecovery
+# Copied from bin/<arch>/ by oled-start
+/NanoHatOLED
+# Legacy update mechanism
+/update.zip
+__pycache__/
+*.pyc
