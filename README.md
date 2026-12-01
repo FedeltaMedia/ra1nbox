@@ -191,11 +191,16 @@ Ra1nbox is provided as-is and is not updated for newer systems:
 - The **[checkra1n](https://checkra.in/) team** for checkra1n, which made all of this possible.
 - **FriendlyARM** for the NanoPi, the NanoHat OLED and the BakeBit/NanoHatOLED code.
 - **[palera1nbox](https://palera1nbox.s00r1.com/)**, which carries the idea on with palera1n.
-- Everyone on r/jailbreak who built, bought, tested or helped others with a Ra1nbox.
+- Everyone on [r/jailbreak](https://www.reddit.com/r/jailbreak/) who built, bought, tested or helped others with a Ra1nbox.
 
 ## License
 
 Ra1nbox (`ra1nbox.py`, `oled-start`, logo and documentation) is released under the [MIT License](LICENSE),
 © 2020-2026 Fedelta Media. Third-party components are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+**License history:** releases 1.0 to 2.3.1 (2020-2021) were distributed as closed freeware for personal use only
+("do not redistribute and/or sell without written consent"). **Since 1 December 2026, Ra1nbox is open source under the
+MIT License.** This applies to the code in this repository, which is the same code as 2.3.1 apart from the 2.3.2 changes
+listed above.
 
 Ra1nbox is not affiliated with Apple Inc. or the checkra1n team. Jailbreaking is at your own risk.
