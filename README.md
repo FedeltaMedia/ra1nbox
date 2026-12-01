@@ -22,7 +22,7 @@ Ra1nbox is a [checkra1n](https://checkra.in/) jailbreak box built from a Friendl
 display and three buttons. Plug in your iOS device, follow the instructions on the screen, and Ra1nbox runs checkra1n for
 you. It can also walk you from normal mode, through recovery mode, into DFU mode.
 
-- Launched on 21 February 2020 on [r/jailbreak](https://www.reddit.com/r/jailbreak/comments/f79ou7/release_ra1nbox_jailbreak_without_a_pc_using_a/)
+- Launched on 21 February 2020 on [r/jailbreak](https://www.reddit.com/r/jailbreak/)
 - Video tutorial: <https://www.youtube.com/watch?v=TUxA95flghs>
 - Last official release: **2.3.1** (10 May 2021, checkra1n 0.12.3)
 - **2.3.2** (this repository, December 2026) is the open-source end-of-life release. It is identical to 2.3.1, except that
